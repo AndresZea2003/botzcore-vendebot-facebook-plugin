@@ -1,0 +1,6 @@
+/*
+ * El visor usa la hoja del plugin Navegador y añade sus piezas a lo que
+ * Tailwind mira para saber qué clases hacen falta.
+ */
+@import '../../botzcore-vendebot-navegador-plugin/src/navegador.css';
+@source '../../botzcore-vendebot-navegador-plugin/src';

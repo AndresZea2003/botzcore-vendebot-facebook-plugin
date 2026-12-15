@@ -1,0 +1,7 @@
+{
+	"id": "facebook",
+	"name": "Facebook",
+	"description": "Atiende conversaciones de Messenger y programa publicaciones en Marketplace con el mismo inicio de sesión de Facebook.",
+	"version": "0.1.0",
+	"apps": ["vendebot"]
+}

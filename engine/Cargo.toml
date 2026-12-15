@@ -1,0 +1,22 @@
+[package]
+name = "facebook"
+version = "0.1.0"
+edition = "2024"
+description = "El programa del plugin Facebook reutiliza el Navegador para atender Messenger y preparar publicaciones en Marketplace."
+
+# Como botzcore lo busca al empaquetar un plugin: `engine`.
+[[bin]]
+name = "engine"
+path = "src/main.rs"
+
+# El programa entero está en la biblioteca del plugin Navegador, en la carpeta de al lado. Cuando los dos tengan su
+# repositorio, esto pasa a ser su dirección (`git = "…"`), para que el workflow del release lo encuentre.
+[dependencies]
+navegador = { path = "../../botzcore-vendebot-navegador-plugin/engine" }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
